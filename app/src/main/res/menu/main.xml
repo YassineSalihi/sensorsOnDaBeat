@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/menu_temperature"
+        android:title="@string/menu_temp"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_humidity"
+        android:title="@string/menu_humid"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_proximity"
+        android:title="@string/menu_proximity"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_magnetic"
+        android:title="@string/menu_magnetic"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_accelerometer"
+        android:title="Accéléromètre"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_gravity"
+        android:title="Gravité"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_gyroscope"
+        android:title="Gyroscope"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_steps"
+        android:title="Compteur de pas"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_compass"
+        android:title="Boussole"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_activity"
+        android:title="Reconnaissance d’activité"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_settings"
+        android:orderInCategory="100"
+        android:title="@string/action_settings"
+        app:showAsAction="never" />
+</menu>
